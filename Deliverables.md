@@ -7,11 +7,13 @@
 | Elicitation | [docs/elicitation.md](https://github.com/sarpacar197/swe573-project/blob/main/docs/elicitation.md) |
 | Design | [docs/design.md](https://github.com/sarpacar197/swe573-project/blob/main/docs/design.md) |
 | AI usage | [AI_USAGE.md](https://github.com/sarpacar197/swe573-project/blob/main/AI_USAGE.md) |
-| Milestone report | _reports/m2_acar.md (not yet)_ |
-| Deployment URL | _not yet_ |
-| API documentation (Swagger UI) | _not yet_ |
-| Pre-release `milestone-2` (0.2.0-beta) | _not yet_ |
-| Demo video | _not yet_ |
+| Milestone report | [reports/m2_acar.md](https://github.com/sarpacar197/swe573-project/blob/main/reports/m2_acar.md) |
+| Deployment URL | https://craft-archive.onrender.com |
+| API documentation (Swagger UI) | https://craft-archive.onrender.com/api/docs/ |
+| Pre-release `milestone-2` (0.2.0-beta) | https://github.com/sarpacar197/swe573-project/releases/tag/milestone-2 |
+| Test results | [test_results.txt](https://github.com/sarpacar197/swe573-project/blob/main/reports/test_results.txt) |
+| Installation | [README.md](https://github.com/sarpacar197/swe573-project/blob/main/README.md) |
+| Demo video | https://www.youtube.com/watch?v=Hc5wfywe7sU |
 
 ### Final — code freeze 06.12.2026 23:59, demo 08.12.2026
 | Deliverable | Link |

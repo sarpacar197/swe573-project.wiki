@@ -1,6 +1,7 @@
 - [Home](Home)
 - [Deliverables](Deliverables)
 - [Requirements (SRS)](Requirements-SRS)
+- [Functional requirements](Functional-Requirements)
 - [Elicitation](Elicitation)
 - [Design](Design)
 - [Git commands](git-commands)

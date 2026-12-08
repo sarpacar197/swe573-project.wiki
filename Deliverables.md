@@ -19,6 +19,7 @@
 | Deliverable | Link |
 |---|---|
 | Requirements (SRS) | [Requirements (SRS)](Requirements-SRS) |
+| Functional requirements (with status) | [Functional requirements](Functional-Requirements) |
 | Elicitation | [Elicitation](Elicitation) |
 | Design | [Design](Design) |
 | AI usage | [AI_USAGE.md](https://github.com/sarpacar197/swe573-project/blob/main/AI_USAGE.md) |

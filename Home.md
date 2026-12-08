@@ -11,6 +11,7 @@ Stack: Django, Django REST Framework, drf-spectacular (Swagger UI), Django templ
 ## Pages
 - [Deliverables](Deliverables): links to every deliverable
 - [Requirements (SRS)](Requirements-SRS)
+- [Functional requirements](Functional-Requirements)
 - [Elicitation questions and assumptions](Elicitation)
 - [Design](Design)
 - [Issues](https://github.com/sarpacar197/swe573-project/issues)

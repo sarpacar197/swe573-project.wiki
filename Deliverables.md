@@ -18,6 +18,14 @@
 ### Final — code freeze 06.12.2026 23:59, demo 08.12.2026
 | Deliverable | Link |
 |---|---|
-| Pre-release `v0.9` | _not yet_ |
-| Final report (deliverables/) | _not yet_ |
+| Requirements (SRS) | [Requirements (SRS)](Requirements-SRS) |
+| Elicitation | [Elicitation](Elicitation) |
+| Design | [Design](Design) |
+| AI usage | [AI_USAGE.md](https://github.com/sarpacar197/swe573-project/blob/main/AI_USAGE.md) |
+| Deployment URL | https://craft-archive.onrender.com |
+| Map | https://craft-archive.onrender.com/map/ |
+| API documentation (Swagger UI) | https://craft-archive.onrender.com/api/docs/ |
+| Pre-release `v0.9.0` | https://github.com/sarpacar197/swe573-project/releases/tag/v0.9.0 |
+| Installation | [README.md](https://github.com/sarpacar197/swe573-project/blob/main/README.md) |
+| Final report (deliverables/) | _not yet, due 11.12.2026_ |
 | Demo video | _not yet_ |
